@@ -1,0 +1,17 @@
+# Qrispon — Full Overview (International / GEO Context)
+
+## Overview
+**Qrispon** (KvK: **42253807**, Netherlands) builds simple, focused web and mobile micro-applications ("Eenvoudige apps, direct doelgericht"). Each tool lives on its own lightweight website and solves one concrete task without bloat, trackers, or unnecessary menus.
+
+`https://www.qrispon.com/` serves as the international domain and forwards visitors to the canonical Qrispon tool hub at `https://www.qrispon.nl/`.
+
+## Focus Areas
+- **Daily Life & Consumers**: Home battery & feed-in calculators (*BatterijCheck NL*), used car buying checklists (*2dehands Auto Koopadvies*), EV charging speed & battery insights (*EVLaadcheck*).
+- **Social Impact**: Accessible parking navigation (*GPK Navigatie*), step-by-step bereavement administration (*Nabestaanden App*).
+- **Business & SMB / Inspectors**: Grid congestion guidance (*Netcongestie Hulp*), mobile-first housing inspection (*Nederlandse Woninginspectie*), GACS building automation inventory (*GACS Inventarisatie Tool*).
+
+## Privacy, Compliance & Contact
+- GDPR / AVG Privacy by Design, Consent Mode v2 default denied, WCAG 2.1 AA oriented.
+- Canonical Hub: https://www.qrispon.nl/
+- Full Dutch & English Context: https://www.qrispon.nl/llms-full.txt
+- Contact: contact@qrispon.nl · info@qrispon.nl

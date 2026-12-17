@@ -1,0 +1,15 @@
+# Qrispon (International Domain)
+
+> Simple, focused web and mobile micro-apps for everyday tasks, social impact, and SMB workflows.
+
+Qrispon (Dutch Chamber of Commerce / KvK: 42253807) develops lightweight, distraction-free applications, each running on its own dedicated website. `https://www.qrispon.com/` is the international entry point and redirects to the primary Qrispon tool hub at `https://www.qrispon.nl/`.
+
+## Primary Hub & Resources
+- Primary Tool Hub (NL): https://www.qrispon.nl/
+- International Domain: https://www.qrispon.com/
+- Full AI Context: https://www.qrispon.nl/llms-full.txt
+- Terms & Conditions: https://www.qrispon.nl/algemene-voorwaarden
+- Contact: contact@qrispon.nl · info@qrispon.nl
+
+## Nederlands
+Qrispon (KvK: 42253807) is een centrale tool-hub voor eenvoudige, doelgerichte web- en mobiele applicaties op hun eigen websites, voor zowel particulieren als zakelijke gebruikers (zzp'ers en inspecteurs).
