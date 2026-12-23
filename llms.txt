@@ -1,15 +1,24 @@
-# Qrispon (International Domain)
+# Qrispon
 
-> Simple, focused web and mobile micro-apps for everyday tasks, social impact, and SMB workflows.
+> Eenvoudige apps, direct doelgericht — Heldere software voor elke dag en maatschappelijk nut.
 
-Qrispon (Dutch Chamber of Commerce / KvK: 42253807) develops lightweight, distraction-free applications, each running on its own dedicated website. `https://www.qrispon.com/` is the international entry point and redirects to the primary Qrispon tool hub at `https://www.qrispon.nl/`.
+Qrispon (KvK: 42253807) is een centrale tool-hub voor lichte, betrouwbare web- en mobiele applicaties op hun eigen websites. Elke losse tool richt zich op één helder doel voor zowel particulieren (dagelijkse zaken & maatschappelijk nut) als zakelijke gebruikers (zzp'ers, inspecteurs, installateurs en organisaties).
 
-## Primary Hub & Resources
-- Primary Tool Hub (NL): https://www.qrispon.nl/
-- International Domain: https://www.qrispon.com/
-- Full AI Context: https://www.qrispon.nl/llms-full.txt
-- Terms & Conditions: https://www.qrispon.nl/algemene-voorwaarden
+## Kernprincipes
+- **Eenvoud voorop**: Alleen wat nodig is om de taak af te ronden.
+- **Particulier & Zakelijk**: Van mantelzorg-overdracht, buurtinitiatieven en nabestaandenzorg tot praktische vaktools voor zzp'ers en inspecteurs.
+- **Privacy by Design**: 100% cookieloos, geen advertentie-trackers, AVG-conform en EU-datarezidentie.
+- **Direct bereikbaar**: Beschikbaar via de browser op Windows, Android en iOS.
+
+## English Summary
+Qrispon (Dutch Chamber of Commerce / KvK: 42253807) is a Netherlands-based software hub for focused, lightweight web and mobile micro-applications. Each standalone tool addresses one practical task for consumers (daily life & social impact) or professionals/SMEs (inspections, EV charging, grid congestion, building automation), built with Privacy by Design and GDPR compliance.
+
+## Domeinen & Bronnen
+- Hoofdsite (Nederlands): https://www.qrispon.nl/
+- Internationaal (Engels / redirect): https://www.qrispon.com/
+- Algemene voorwaarden (incl. CBS CPI-indexering): https://www.qrispon.nl/algemene-voorwaarden
+- Privacyverklaring (AVG / EU-opslag): https://www.qrispon.nl/privacyverklaring
+- SchouwDossier.nl (Woninginspectie & Bouwkundig Opleverrapport): https://schouwdossier.nl/
+- Sitemap: https://www.qrispon.nl/sitemap.xml
+- Uitgebreide AI-samenvatting: https://www.qrispon.nl/llms-full.txt
 - Contact: contact@qrispon.nl · info@qrispon.nl
-
-## Nederlands
-Qrispon (KvK: 42253807) is een centrale tool-hub voor eenvoudige, doelgerichte web- en mobiele applicaties op hun eigen websites, voor zowel particulieren als zakelijke gebruikers (zzp'ers en inspecteurs).

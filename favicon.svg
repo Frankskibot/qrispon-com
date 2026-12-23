@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Qrispon beeldmerk">
+  <defs>
+    <linearGradient id="q-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#0066FF" />
+    </linearGradient>
+    <linearGradient id="q-emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0B192C" />
+  <!-- Faceted hexagonal Q-symbol -->
+  <polygon points="32,8 52,19 52,35 42,29 42,24 32,18 22,24 22,38 32,44 37,41 44,48 32,54 12,43 12,19" fill="url(#q-cyan)" />
+  <polygon points="32,8 52,19 42,24 32,18" fill="#06B6D4" opacity="0.9" />
+  <polygon points="32,33 52,45 45,54 27,42" fill="url(#q-emerald)" />
+  <polygon points="42,29 52,35 52,45 42,39" fill="#0066FF" />
+</svg>

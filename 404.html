@@ -2,32 +2,166 @@
 <html lang="nl">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://ahrqyhtzygdgpbhatude.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none';"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self' https://ahrqyhtzygdgpbhatude.supabase.co; base-uri 'self'; form-action 'self'; object-src 'none';"
     />
-    <title>Qrispon — Simple, focused apps (www.qrispon.nl)</title>
+
+    <title>Qrispon — Privacy-by-Design Product Studio &amp; Tool-Hub</title>
     <meta
       name="description"
-      content="Qrispon (KvK: 42253807) ontwikkelt eenvoudige, doelgerichte web- en mobiele apps voor dagelijkse zaken, maatschappelijk nut en zakelijke inspecties."
+      content="Qrispon ontwikkelt lichte, EU-conforme webapps en zakelijke platforms op eigen domeinen. 100% cookieloos, Privacy by Design en direct inzetbaar voor bedrijven, partners en particulieren."
     />
-    <meta name="robots" content="index, follow" />
+    <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#F8FAFC" />
+
+    <!-- Canonical & Hreflang -->
     <link rel="canonical" href="https://www.qrispon.nl/" />
     <link rel="alternate" hreflang="nl-NL" href="https://www.qrispon.nl/" />
     <link rel="alternate" hreflang="en" href="https://www.qrispon.com/" />
     <link rel="alternate" hreflang="x-default" href="https://www.qrispon.nl/" />
     <link rel="alternate" type="text/plain" title="LLMs Context" href="https://www.qrispon.com/llms.txt" />
-    <meta http-equiv="refresh" content="2; url=https://www.qrispon.nl/" />
-    <script src="/redirect.js"></script>
-  </head>
-  <body style="font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; color: #0b192c; display: grid; place-items: center; min-height: 100vh; margin: 0; padding: 1.5rem; text-align: center;">
-    <main>
-      <h1 style="font-size: 1.25rem; margin: 0 0 0.5rem;">Qrispon</h1>
-      <p style="margin: 0 0 1rem;">
-        Je wordt doorgestuurd naar <a href="https://www.qrispon.nl/" style="color: #0066ff; font-weight: 600;">https://www.qrispon.nl/</a>.
-      </p>
-      <p style="margin: 0; font-size: 0.875rem; color: #475569;">Qrispon · KvK-nummer: 42253807</p>
-    </main>
+
+    <!-- PWA & iOS -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content="Qrispon" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="nl_NL" />
+    <meta property="og:site_name" content="Qrispon" />
+    <meta
+      property="og:title"
+      content="Qrispon — Eenvoudige apps, direct doelgericht"
+    />
+    <meta
+      property="og:description"
+      content="Heldere software voor particulier en zakelijk gebruik. Zonder overbodige ballast, direct doelgericht en AVG-vriendelijk."
+    />
+    <meta property="og:url" content="https://www.qrispon.com/" />
+    <meta property="og:image" content="https://www.qrispon.nl/pwa-512x512.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Qrispon — Eenvoudige apps, direct doelgericht"
+    />
+    <meta
+      name="twitter:description"
+      content="Heldere software voor elke dag en maatschappelijk nut. Zonder ruis en direct doelgericht."
+    />
+    <meta name="twitter:image" content="https://www.qrispon.nl/pwa-512x512.png" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.qrispon.nl/#organization",
+            "name": "Qrispon",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "KvK",
+              "value": "42253807"
+            },
+            "url": "https://www.qrispon.nl/",
+            "sameAs": ["https://www.qrispon.com/"],
+            "logo": "https://www.qrispon.nl/pwa-512x512.png",
+            "description": "Qrispon ontwikkelt eenvoudige, doelgerichte apps en webapplicaties voor dagelijks gebruik en maatschappelijk nut."
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.qrispon.nl/#website",
+            "url": "https://www.qrispon.nl/",
+            "name": "Qrispon",
+            "inLanguage": "nl-NL",
+            "publisher": {
+              "@id": "https://www.qrispon.nl/#organization"
+            },
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.qrispon.nl/?q={search_term_string}#tools",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://www.qrispon.nl/#app",
+            "name": "Qrispon Tool-Hub",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Web, Windows, Android, iOS",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "EUR"
+            },
+            "publisher": {
+              "@id": "https://www.qrispon.nl/#organization"
+            },
+            "description": "Centrale tool-hub en PWA-startpunt voor losse, doelgerichte web- en mobiele applicaties van Qrispon op hun eigen websites."
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://www.qrispon.nl/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Wat doet Qrispon precies?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Qrispon is een centrale tool-hub die losse, doelgerichte web- en mobiele applicaties bundelt. Elke app heeft één duidelijk doel en draait op een eigen lichte website."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Hoe gaat Qrispon om met privacy en de AVG?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Qrispon werkt volgens Privacy by Design. Deze website is 100% cookieloos zonder advertentie-trackers of externe analytics-scripts, gegevens blijven zoveel mogelijk lokaal en cloudoplossingen draaien binnen de EU."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Hoe werkt toegang tot de losse Qrispon-tools?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Elke tool draait op een eigen overzichtelijke website en is toegankelijk op Windows, Android en iOS. Waar van toepassing bieden tools een gratis basisdeel naast een transparant eenmalig aankoop- of abonnementsmodel."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Voor wie zijn de tools van Qrispon bedoeld?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Voor zowel zakelijke gebruikers en B2B2C-partners (zoals SchouwDossier.nl, GACS Inventarisatie Tool en Netcongestie Hulp) als particulieren voor dagelijkse regelzaken en maatschappelijk nut (zoals BatterijCheck NL, EVLaadcheck, GPK Navigatie en de Nabestaanden App)."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-CxnYG6Xg.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Gcqi1CGk.css">
+  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
   </body>
 </html>

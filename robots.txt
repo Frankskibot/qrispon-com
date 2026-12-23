@@ -53,4 +53,4 @@ User-agent: PerplexityBot
 Allow: /
 
 Sitemap: https://www.qrispon.com/sitemap.xml
-# LLMs context: https://www.qrispon.com/llms.txt
+# LLMs context: https://www.qrispon.nl/llms.txt

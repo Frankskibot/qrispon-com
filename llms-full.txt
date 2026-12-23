@@ -1,17 +1,40 @@
-# Qrispon — Full Overview (International / GEO Context)
+# Qrispon — Volledig Overzicht (GEO / LLM Context)
 
-## Overview
-**Qrispon** (KvK: **42253807**, Netherlands) builds simple, focused web and mobile micro-applications ("Eenvoudige apps, direct doelgericht"). Each tool lives on its own lightweight website and solves one concrete task without bloat, trackers, or unnecessary menus.
+## Samenvatting
+**Qrispon** ("Eenvoudige apps, direct doelgericht", KvK-nummer: **42253807**) is een Nederlandse onderneming die lichte, toegankelijke webapplicaties ontwerpt voor zowel particulieren (dagelijks gebruik en maatschappelijk nut) als zakelijke gebruikers (zzp'ers, inspecteurs, installateurs en organisaties). In plaats van overladen platforms met tientallen menu's en trackers biedt Qrispon compacte, rustige micro-apps die direct werken in de browser.
 
-`https://www.qrispon.com/` serves as the international domain and forwards visitors to the canonical Qrispon tool hub at `https://www.qrispon.nl/`.
+## English Summary
+**Qrispon** (KvK: **42253807**, Netherlands) develops focused, distraction-free web and mobile micro-apps for everyday life, social impact, and Dutch SMB/inspection workflows. Each tool runs on its own lightweight website with a clear separation between a free basic tier and transparent one-time or subscription options, following GDPR/AVG Privacy by Design and WCAG 2.1 AA accessibility.
 
-## Focus Areas
-- **Daily Life & Consumers**: Home battery & feed-in calculators (*BatterijCheck NL*), used car buying checklists (*2dehands Auto Koopadvies*), EV charging speed & battery insights (*EVLaadcheck*).
-- **Social Impact**: Accessible parking navigation (*GPK Navigatie*), step-by-step bereavement administration (*Nabestaanden App*).
-- **Business & SMB / Inspectors**: Grid congestion guidance (*Netcongestie Hulp*), mobile-first housing inspection (*Nederlandse Woninginspectie*), GACS building automation inventory (*GACS Inventarisatie Tool*).
+## Domeinen & Talen
+- **Nederlands (primair)**: https://www.qrispon.nl/ (`nl-NL`)
+- **Internationaal (Engels / redirect)**: https://www.qrispon.com/ (`en`)
+- **Algemene voorwaarden**: https://www.qrispon.nl/algemene-voorwaarden
+- **Sitemap**: https://www.qrispon.nl/sitemap.xml
 
-## Privacy, Compliance & Contact
-- GDPR / AVG Privacy by Design, Consent Mode v2 default denied, WCAG 2.1 AA oriented.
-- Canonical Hub: https://www.qrispon.nl/
-- Full Dutch & English Context: https://www.qrispon.nl/llms-full.txt
-- Contact: contact@qrispon.nl · info@qrispon.nl
+## Belangrijkste onderdelen op de website
+1. **Centrale Tool-Hub & Zoekbalk (`#tools`)**: Een overzichtelijke hub waar bezoekers direct kunnen zoeken en filteren tussen alle losse Qrispon-tools (*Alle tools*, *Zakelijk & ZZP*, *Maatschappelijk nut*, *Dagelijks leven*) en meteen het eigen website-adres van elke applicatie kunnen openen of bekijken.
+2. **Live product & Pilot-concepten op eigen domeinen**:
+   - *SchouwDossier.nl* (`schouwdossier.nl` — Live product · Zakelijk & Particulier, mobile-first woninginspectie & opleverrapport)
+   - *BatterijCheck NL* (`batterijcheck.nl` — Pilot / Op aanvraag · Dagelijks leven, thuisbatterij & terugleverkosten calculator)
+   - *GPK Navigatie* (`gpknavigatie.nl` — Pilot / Op aanvraag · Maatschappelijk nut, parkeer- en navigatiehulp voor gehandicaptenparkeerkaart)
+   - *2dehands Auto Koopadvies* (`autokoopcheck.nl` — Pilot / Op aanvraag · Dagelijks leven, beslis- en onderhandelingshulp voor occasions)
+   - *Netcongestie Hulp* (`netcongestiehulp.nl` — Pilot / Op aanvraag · Zakelijk & ZZP, inzicht in aansluitcapaciteit en piekbelasting)
+   - *EVLaadcheck* (`evlaadcheck.nl` — Pilot / Op aanvraag · Dagelijks leven, 1-fase/3-fase/DC laadsnelheid en accustatus)
+   - *GACS Inventarisatie Tool* (`gacstool.nl` — Pilot / Op aanvraag · Zakelijk & ZZP, interactieve GACS-portefeuilledossiers)
+   - *Nabestaanden App* (`nabestaanden.nl` — Pilot / Op aanvraag · Maatschappelijk nut, stapsgewijze regelzaken na een overlijden)
+3. **Missie & Kernwaarden (`#missie`)**:
+   - Eén taak per website — Geen alles-in-één doolhof
+   - Privacy & NL/EU-waarborg (100% cookieloos, 0 ad-trackers, AVG / WCAG AA)
+   - Maatschappelijk nut, Zakelijk & Heldere betrouwbaarheid (Particulier & Zakelijk)
+4. **Privacy, AVG & Toegankelijkheid**:
+   - Duidelijke scheiding tussen het gratis basisdeel en eventuele eenmalige aankopen of abonnementen.
+   - 100% cookieloos zonder advertentie-trackers of blokkerende cookiebanners.
+   - Ontworpen volgens WCAG 2.1 AA-richtlijnen (contrast, toetsenbordnavigatie, `prefers-reduced-motion`).
+   - Algemene voorwaarden beschikbaar via `/algemene-voorwaarden`.
+
+## Bedrijfsgegevens & Contact
+- Bedrijfsnaam: Qrispon
+- KvK-nummer: 42253807
+- E-mail: contact@qrispon.nl · info@qrispon.nl
+- Website: https://www.qrispon.nl/
