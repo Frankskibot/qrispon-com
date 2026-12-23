@@ -1,40 +1,82 @@
 # Qrispon — Volledig Overzicht (GEO / LLM Context)
 
 ## Samenvatting
-**Qrispon** ("Eenvoudige apps, direct doelgericht", KvK-nummer: **42253807**) is een Nederlandse onderneming die lichte, toegankelijke webapplicaties ontwerpt voor zowel particulieren (dagelijks gebruik en maatschappelijk nut) als zakelijke gebruikers (zzp'ers, inspecteurs, installateurs en organisaties). In plaats van overladen platforms met tientallen menu's en trackers biedt Qrispon compacte, rustige micro-apps die direct werken in de browser.
+**Qrispon** (*"Qrispon — Privacy-by-Design Product Studio & Tool-Hub"*, KvK-nummer: **42253807**) is een Nederlandse productstudio en centrale tool-hub die lichte, EU-conforme webapplicaties ontwikkelt op eigen domeinen. De studio bedient zowel zakelijke organisaties en B2B2C-distributiepartners (via hoog-ticket B2B-jaarcontracten en eigen-domein uitrol) als particulieren (dagelijks gebruik en maatschappelijk nut). In plaats van zware portals vol menu's, cookie-walls en advertentietrackers levert Qrispon gerichte software zonder ruis.
 
 ## English Summary
-**Qrispon** (KvK: **42253807**, Netherlands) develops focused, distraction-free web and mobile micro-apps for everyday life, social impact, and Dutch SMB/inspection workflows. Each tool runs on its own lightweight website with a clear separation between a free basic tier and transparent one-time or subscription options, following GDPR/AVG Privacy by Design and WCAG 2.1 AA accessibility.
+**Qrispon** (KvK: **42253807**, Netherlands) is an EU Privacy-by-Design Product Studio & Tool-Hub building lightweight, compliant web applications on dedicated domains for both organizations (B2B annual contracts, B2B2C partner rollouts) and consumers. Flagship live product **SchouwDossier.nl** digitizes Dutch residential property inspections (BW 7:224) with offline-first PWA support, PDOK/EP-online lookups, EXIF/GPS stripping, and SHA-256 sealing. Qrispon websites are 100% cookie-free, use self-hosted fonts, run zero third-party ad trackers, and operate EU-only telemetry and cloud infrastructure in Ireland (`eu-west-1`).
 
-## Domeinen & Talen
-- **Nederlands (primair)**: https://www.qrispon.nl/ (`nl-NL`)
-- **Internationaal (Engels / redirect)**: https://www.qrispon.com/ (`en`)
+## Domeinen & Juridische Pagina's
+- **Nederlands (primair / canonical)**: https://www.qrispon.nl/ (`nl-NL`)
+- **Direct live spiegel op .com**: https://www.qrispon.com/
 - **Algemene voorwaarden**: https://www.qrispon.nl/algemene-voorwaarden
+- **Privacyverklaring**: https://www.qrispon.nl/privacyverklaring
 - **Sitemap**: https://www.qrispon.nl/sitemap.xml
+- **Beknopte AI-samenvatting**: https://www.qrispon.nl/llms.txt
 
-## Belangrijkste onderdelen op de website
-1. **Centrale Tool-Hub & Zoekbalk (`#tools`)**: Een overzichtelijke hub waar bezoekers direct kunnen zoeken en filteren tussen alle losse Qrispon-tools (*Alle tools*, *Zakelijk & ZZP*, *Maatschappelijk nut*, *Dagelijks leven*) en meteen het eigen website-adres van elke applicatie kunnen openen of bekijken.
-2. **Live product & Pilot-concepten op eigen domeinen**:
-   - *SchouwDossier.nl* (`schouwdossier.nl` — Live product · Zakelijk & Particulier, mobile-first woninginspectie & opleverrapport)
-   - *BatterijCheck NL* (`batterijcheck.nl` — Pilot / Op aanvraag · Dagelijks leven, thuisbatterij & terugleverkosten calculator)
-   - *GPK Navigatie* (`gpknavigatie.nl` — Pilot / Op aanvraag · Maatschappelijk nut, parkeer- en navigatiehulp voor gehandicaptenparkeerkaart)
-   - *2dehands Auto Koopadvies* (`autokoopcheck.nl` — Pilot / Op aanvraag · Dagelijks leven, beslis- en onderhandelingshulp voor occasions)
-   - *Netcongestie Hulp* (`netcongestiehulp.nl` — Pilot / Op aanvraag · Zakelijk & ZZP, inzicht in aansluitcapaciteit en piekbelasting)
-   - *EVLaadcheck* (`evlaadcheck.nl` — Pilot / Op aanvraag · Dagelijks leven, 1-fase/3-fase/DC laadsnelheid en accustatus)
-   - *GACS Inventarisatie Tool* (`gacstool.nl` — Pilot / Op aanvraag · Zakelijk & ZZP, interactieve GACS-portefeuilledossiers)
-   - *Nabestaanden App* (`nabestaanden.nl` — Pilot / Op aanvraag · Maatschappelijk nut, stapsgewijze regelzaken na een overlijden)
-3. **Missie & Kernwaarden (`#missie`)**:
-   - Eén taak per website — Geen alles-in-één doolhof
-   - Privacy & NL/EU-waarborg (100% cookieloos, 0 ad-trackers, AVG / WCAG AA)
-   - Maatschappelijk nut, Zakelijk & Heldere betrouwbaarheid (Particulier & Zakelijk)
-4. **Privacy, AVG & Toegankelijkheid**:
-   - Duidelijke scheiding tussen het gratis basisdeel en eventuele eenmalige aankopen of abonnementen.
-   - 100% cookieloos zonder advertentie-trackers of blokkerende cookiebanners.
-   - Ontworpen volgens WCAG 2.1 AA-richtlijnen (contrast, toetsenbordnavigatie, `prefers-reduced-motion`).
-   - Algemene voorwaarden beschikbaar via `/algemene-voorwaarden`.
+## Wat doen wij — Privacy by Design bij Qrispon
+**Propositie**: *Lichte, EU-conforme webapps die direct converteren — zonder datahonger.* Qrispon bouwt razendsnelle, EU-conforme webapps op eigen domeinen — van hoog-ticket B2B-jaarcontracten en B2B2C-partnerschappen tot directe consumententools, volledig zonder advertentietrackers of verplichte portals.
+
+### Wat is Privacy by Design?
+Bij de meeste digitale tools wordt privacy pas achteraf toegevoegd via een juridische disclaimer of een irritante cookiebanner. Privacy by Design draait dat proces om: gegevensbescherming vormt het fundament van onze architectuur vanaf de allereerste regel code. Wij verzamelen simpelweg geen data die niet strikt noodzakelijk is voor de werking van de app.
+
+### Waarom Qrispon hiervoor kiest
+Wij geloven dat krachtige software niet ten koste hoeft te gaan van de privacy van gebruikers. Door privacy standaard in het ontwerp te verankeren bouwen we applicaties die van nature licht, veilig en transparant zijn. Geen overbodige scripts van derden, geen verborgen datastromen, maar maximale controle op je eigen domein.
+
+### De 4 commerciële voordelen voor organisaties
+1. **Hogere conversie zonder frictie**: Geen verplichte portals of opdringerige cookie-walls betekent dat bezoekers en zakelijke beslissers direct toegang hebben tot de tool of het aanbod.
+2. **Direct vertrouwen bij B2B- en B2C-klanten**: Vooral bij hoog-ticket B2B-jaarcontracten en B2B2C-partnerschappen geeft aantoonbare AVG-compliance (GDPR) de doorslag bij de inkoop- en juridische afdeling.
+3. **Razendsnelle laadtijden**: Zonder zware advertentietrackers zijn onze webapps extreem licht. Dat zorgt voor een betere gebruikerservaring én betere posities in zoekmachines.
+4. **Toekomstbestendig en risicovrij**: Je bent direct voorbereid op strengere Europese wetgeving en minimaliseert de kans op datalekken of boetes, zonder dat je achteraf dure aanpassingen hoeft te doen.
+
+### Cookieloze & 0-storage EU-telemetrie
+- De centrale site en Qrispon-apps zijn **100% cookieloos**, zonder Google Analytics, zonder advertentiepixels en zonder tracking-opslag in `localStorage` of `sessionStorage`.
+- Eventuele anonieme bezoekmeting verloopt via een lichte first-party 0-storage beacon (`credentials: 'omit'`) naar Qrispon's eigen EU-database in **Ierland (`eu-west-1`)** met een kortstondig in-memory token per paginalading — zonder IP-opslag, zonder cookies en zonder URL-queryparameters.
+- Zelf-gehoste lettertypes (`@fontsource`) voorkomen IP-lekkage naar externe font-CDN's; strikte CSP-headers blokkeren externe trackingbronnen.
+
+## Portfolio: Live product & Pilot-concepten op eigen domeinen
+
+### Live product
+1. **SchouwDossier.nl (Woninginspectie)** (`https://schouwdossier.nl/`)
+   - Doelgroep: Zakelijk & ZZP (vastgoedbeheerders, verhuurders, inspecteurs) en particulieren.
+   - Commercieel model: Gratis lokaal (€ 0) · € 4,95 losse inspectie (iDEAL | Wero) · B2B-jaarcontracten.
+   - Functies: Begin-, voor- en eindinspecties onder BW 7:224 & Wet goed verhuurderschap, automatische PDOK kadaster- en RVO EP-online energielabel-lookup, offline-first PWA, foto-annotatie, automatische EXIF-/GPS-stripping, SHA-256 verzegeling en A4 PDF-opleverrapport.
+   - Privacy: Gratis modus blijft 100% lokaal op het apparaat; betaald archief draait EU-only in Ierland (`eu-west-1`).
+
+### Pilot / Op aanvraag (7 concepten voor B2B, B2B2C-partners & consumenten)
+2. **GACS Inventarisatie Tool** (`https://gacstool.nl/`) — *Zakelijk & ZZP · Mobiel & PWA*
+   - Interactieve GACS- en EPBD-inventarisatieapp voor gebouwenbeheerders, installateurs en adviseurs met portefeuilledossiers, foto's, energielabeldata en geannoteerde plattegronden.
+   - Commercieel model: B2B-jaarcontract · Partner-uitrol.
+3. **Netcongestie Hulp** (`https://netcongestiehulp.nl/`) — *Zakelijk & ZZP · Web*
+   - Inzicht in netcongestie, gecontracteerd vermogen, kwartierpieken en haalbare vervolgstappen (energiebeheer, fasering, batterijopslag) per aansluiting.
+   - Commercieel model: B2B multi-EAN licentie · Energieadviseurs.
+4. **GPK Navigatie** (`https://gpknavigatie.nl/`) — *Maatschappelijk nut · Mobiel & PWA*
+   - Real-time parkeer- en navigatiehulp, gemeentelijke voorwaarden en kentekenregistratie tegen scanauto's voor houders van een Gehandicaptenparkeerkaart (GPK).
+   - Commercieel model: Gemeenten & B2B2C · Gratis basisdeel.
+5. **Nabestaanden App** (`https://nabestaanden.nl/`) — *Maatschappelijk nut · Web*
+   - Rustige, stapsgewijze begeleiding in helder Nederlands bij praktische regelzaken na een overlijden, ingedeeld per tijdfase en zonder accountdwang.
+   - Commercieel model: B2B2C-uitvaartpartners · Rustige B2C.
+6. **BatterijCheck NL** (`https://batterijcheck.nl/`) — *Dagelijks leven · Web*
+   - Thuisbatterij & Terugleverkosten Calculator voor huishoudens met zonnepanelen — onafhankelijk en zonder verkooptrechter of leadverkoop.
+   - Commercieel model: Consumententool · B2B2C energiepartners.
+7. **EVLaadcheck** (`https://evlaadcheck.nl/`) — *Dagelijks leven · Web*
+   - Occasion EV batterij- en laadsnelheidcheck (1-fase vs. 3-fase AC en DC-snelladen) plus SoH-beoordelingschecklist bij bezichtiging.
+   - Commercieel model: Consumententool · Lease & occasion-partners.
+8. **2dehands Auto Koopadvies** (`https://autokoopcheck.nl/`) — *Dagelijks leven · Web*
+   - Model-specifieke beslis- en onderhandelingshulp voor particulieren bij aankoop van een tweedehands auto.
+   - Commercieel model: Gratis basisdeel · Eenmalige unlock.
+
+## Dual-Track Samenwerking & Aanvraag
+Via het Dual-Track aanvraagformulier op `https://www.qrispon.nl/#contact` kiezen bezoekers direct tussen:
+- **Zakelijk & B2B2C-partner** (jaarcontracten, portefeuillelicenties, B2B2C-distributie of eigen-domein pilot)
+- **Tool-idee of vraag** (consumententool, maatschappelijk initiatief of algemene vraag)
+Invoer blijft lokaal in de browser en genereert in één klik een veilig e-mailconcept.
 
 ## Bedrijfsgegevens & Contact
 - Bedrijfsnaam: Qrispon
 - KvK-nummer: 42253807
 - E-mail: contact@qrispon.nl · info@qrispon.nl
-- Website: https://www.qrispon.nl/
+- Primaire website: https://www.qrispon.nl/
+- Live spiegel: https://www.qrispon.com/
+- Privacyverklaring: https://www.qrispon.nl/privacyverklaring
+- Algemene voorwaarden: https://www.qrispon.nl/algemene-voorwaarden
