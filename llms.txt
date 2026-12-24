@@ -29,11 +29,12 @@ Lichte, EU-conforme webapps die direct converteren — zonder datahonger.
 Qrispon (Dutch Chamber of Commerce / KvK: 42253807, VAT ID: NL005618957B22) is a Netherlands-based EU Privacy-by-Design Product Studio & Tool-Hub. We build fast, focused, cookie-free web applications on dedicated domains for B2B annual contracts, B2B2C distribution partners, and everyday consumer utility (led by live platform Opleverbewijs at opleverbewijs.nl). Zero ad trackers, zero external font CDNs, and EU-only infrastructure in Ireland (`eu-west-1`) ensure frictionless conversion and demonstrable GDPR/AVG compliance.
 
 ## Domeinen & Bronnen
-- Primair / Canonical (Nederlands): https://www.qrispon.nl/
-- Direct live spiegel op .com: https://www.qrispon.com/
-- Algemene voorwaarden (incl. CBS CPI-indexering): https://www.qrispon.nl/algemene-voorwaarden
-- Privacyverklaring (AVG / SOC 2 / EU-opslag): https://www.qrispon.nl/privacyverklaring
+- Canonical (.com / `x-default`): https://www.qrispon.com/
+- Nederlandse zustersite (`nl-NL`): https://www.qrispon.nl/
+- Algemene voorwaarden (incl. CBS CPI-indexering): https://www.qrispon.com/algemene-voorwaarden
+- Privacyverklaring (AVG / SOC 2 / EU-opslag): https://www.qrispon.com/privacyverklaring
 - Live product — Opleverbewijs: https://opleverbewijs.nl/ (alias: https://opleverbewijs.online/)
-- Sitemap: https://www.qrispon.nl/sitemap.xml
-- Uitgebreide AI-samenvatting: https://www.qrispon.nl/llms-full.txt
+- Sitemap: https://www.qrispon.com/sitemap.xml
+- Beknopte AI-samenvatting (llms.txt): https://www.qrispon.com/llms.txt
+- Uitgebreide AI-samenvatting (llms-full.txt): https://www.qrispon.com/llms-full.txt
 - Contact: contact@qrispon.nl · info@qrispon.nl

@@ -7,12 +7,13 @@
 **Qrispon** (KvK: **42253807**, VAT ID: **NL005618957B22**, Netherlands) is an EU Privacy-by-Design Product Studio & Tool-Hub building lightweight, compliant web applications on dedicated domains for both organizations (B2B annual contracts, B2B2C partner rollouts) and consumers. Flagship live product **Opleverbewijs** (`https://opleverbewijs.nl/`, alias `https://opleverbewijs.online/`) digitizes Dutch residential property inspections (BW 7:224) with offline-first PWA support, PDOK/EP-online lookups, EXIF/GPS stripping, and SHA-256 sealing. Qrispon websites are 100% cookie-free, use self-hosted fonts, run zero third-party ad trackers, and operate EU-only telemetry and cloud infrastructure in Ireland (`eu-west-1`).
 
 ## Domeinen & Juridische Pagina's
-- **Nederlands (primair / canonical)**: https://www.qrispon.nl/ (`nl-NL`)
-- **Direct live spiegel op .com**: https://www.qrispon.com/
-- **Algemene voorwaarden**: https://www.qrispon.nl/algemene-voorwaarden
-- **Privacyverklaring**: https://www.qrispon.nl/privacyverklaring
-- **Sitemap**: https://www.qrispon.nl/sitemap.xml
-- **Beknopte AI-samenvatting**: https://www.qrispon.nl/llms.txt
+- **Canonical (.com / `x-default`)**: https://www.qrispon.com/
+- **Nederlandse zustersite (`nl-NL`)**: https://www.qrispon.nl/
+- **Algemene voorwaarden**: https://www.qrispon.com/algemene-voorwaarden
+- **Privacyverklaring**: https://www.qrispon.com/privacyverklaring
+- **Sitemap**: https://www.qrispon.com/sitemap.xml
+- **Beknopte AI-samenvatting (llms.txt)**: https://www.qrispon.com/llms.txt
+- **Uitgebreide AI-samenvatting (llms-full.txt)**: https://www.qrispon.com/llms-full.txt
 
 ## Wat doen wij — Privacy by Design bij Qrispon
 **Propositie**: *Lichte, EU-conforme webapps die direct converteren — zonder datahonger.* Qrispon bouwt razendsnelle, EU-conforme webapps op eigen domeinen — van hoog-ticket B2B-jaarcontracten en B2B2C-partnerschappen tot directe consumententools, volledig zonder advertentietrackers of verplichte portals.
@@ -67,7 +68,7 @@ Wij geloven dat krachtige software niet ten koste hoeft te gaan van de privacy v
    - Commercieel model: Gratis basisdeel · Eenmalige unlock.
 
 ## Dual-Track Samenwerking & Aanvraag
-Via het Dual-Track aanvraagformulier op `https://www.qrispon.nl/#contact` kiezen bezoekers direct tussen:
+Via het Dual-Track aanvraagformulier op `https://www.qrispon.com/#contact` (en `https://www.qrispon.nl/#contact`) kiezen bezoekers direct tussen:
 - **Zakelijk & B2B2C-partner** (jaarcontracten, portefeuillelicenties, B2B2C-distributie of eigen-domein pilot)
 - **Tool-idee of vraag** (consumententool, maatschappelijk initiatief of algemene vraag)
 Invoer blijft lokaal in de browser en genereert in één klik een veilig e-mailconcept.
@@ -77,7 +78,7 @@ Invoer blijft lokaal in de browser en genereert in één klik een veilig e-mailc
 - KvK-nummer: 42253807
 - BTW-id: NL005618957B22
 - E-mail: contact@qrispon.nl · info@qrispon.nl
-- Primaire website: https://www.qrispon.nl/
-- Live spiegel: https://www.qrispon.com/
-- Privacyverklaring: https://www.qrispon.nl/privacyverklaring
-- Algemene voorwaarden: https://www.qrispon.nl/algemene-voorwaarden
+- Canonical (.com / `x-default`): https://www.qrispon.com/
+- Nederlandse zustersite (`nl-NL`): https://www.qrispon.nl/
+- Privacyverklaring: https://www.qrispon.com/privacyverklaring
+- Algemene voorwaarden: https://www.qrispon.com/algemene-voorwaarden

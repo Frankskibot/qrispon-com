@@ -9,7 +9,7 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://www.qrispon.nl/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.qrispon.nl/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.qrispon.com/" />
   </url>
   <url>
     <loc>https://www.qrispon.com/algemene-voorwaarden</loc>
@@ -17,7 +17,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://www.qrispon.nl/algemene-voorwaarden" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.qrispon.nl/algemene-voorwaarden" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.qrispon.com/algemene-voorwaarden" />
   </url>
   <url>
     <loc>https://www.qrispon.com/privacyverklaring</loc>
@@ -25,6 +25,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://www.qrispon.nl/privacyverklaring" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.qrispon.nl/privacyverklaring" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.qrispon.com/privacyverklaring" />
   </url>
 </urlset>

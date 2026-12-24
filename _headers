@@ -9,6 +9,12 @@
 /index.html
   Cache-Control: no-cache, no-store, must-revalidate
 
+/algemene-voorwaarden/index.html
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/privacyverklaring/index.html
+  Cache-Control: no-cache, no-store, must-revalidate
+
 /sw.js
   Cache-Control: no-cache, no-store, must-revalidate
 
