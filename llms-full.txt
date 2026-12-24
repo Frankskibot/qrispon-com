@@ -1,10 +1,10 @@
 # Qrispon — Volledig Overzicht (GEO / LLM Context)
 
 ## Samenvatting
-**Qrispon** (*"Qrispon — Privacy-by-Design Product Studio & Tool-Hub"*, KvK-nummer: **42253807**) is een Nederlandse productstudio en centrale tool-hub die lichte, EU-conforme webapplicaties ontwikkelt op eigen domeinen. De studio bedient zowel zakelijke organisaties en B2B2C-distributiepartners (via hoog-ticket B2B-jaarcontracten en eigen-domein uitrol) als particulieren (dagelijks gebruik en maatschappelijk nut). In plaats van zware portals vol menu's, cookie-walls en advertentietrackers levert Qrispon gerichte software zonder ruis.
+**Qrispon** (*"Qrispon — Privacy-by-Design Product Studio & Tool-Hub"*, KvK-nummer: **42253807**, BTW-id: **NL005618957B22**) is een Nederlandse productstudio en centrale tool-hub die lichte, EU-conforme webapplicaties ontwikkelt op eigen domeinen. De studio bedient zowel zakelijke organisaties en B2B2C-distributiepartners (via hoog-ticket B2B-jaarcontracten en eigen-domein uitrol) als particulieren (dagelijks gebruik en maatschappelijk nut). In plaats van zware portals vol menu's, cookie-walls en advertentietrackers levert Qrispon gerichte software zonder ruis.
 
 ## English Summary
-**Qrispon** (KvK: **42253807**, Netherlands) is an EU Privacy-by-Design Product Studio & Tool-Hub building lightweight, compliant web applications on dedicated domains for both organizations (B2B annual contracts, B2B2C partner rollouts) and consumers. Flagship live product **SchouwDossier.nl** digitizes Dutch residential property inspections (BW 7:224) with offline-first PWA support, PDOK/EP-online lookups, EXIF/GPS stripping, and SHA-256 sealing. Qrispon websites are 100% cookie-free, use self-hosted fonts, run zero third-party ad trackers, and operate EU-only telemetry and cloud infrastructure in Ireland (`eu-west-1`).
+**Qrispon** (KvK: **42253807**, VAT ID: **NL005618957B22**, Netherlands) is an EU Privacy-by-Design Product Studio & Tool-Hub building lightweight, compliant web applications on dedicated domains for both organizations (B2B annual contracts, B2B2C partner rollouts) and consumers. Flagship live product **Opleverbewijs** (`https://opleverbewijs.nl/`, alias `https://opleverbewijs.online/`) digitizes Dutch residential property inspections (BW 7:224) with offline-first PWA support, PDOK/EP-online lookups, EXIF/GPS stripping, and SHA-256 sealing. Qrispon websites are 100% cookie-free, use self-hosted fonts, run zero third-party ad trackers, and operate EU-only telemetry and cloud infrastructure in Ireland (`eu-west-1`).
 
 ## Domeinen & Juridische Pagina's
 - **Nederlands (primair / canonical)**: https://www.qrispon.nl/ (`nl-NL`)
@@ -37,7 +37,7 @@ Wij geloven dat krachtige software niet ten koste hoeft te gaan van de privacy v
 ## Portfolio: Live product & Pilot-concepten op eigen domeinen
 
 ### Live product
-1. **SchouwDossier.nl (Woninginspectie)** (`https://schouwdossier.nl/`)
+1. **Opleverbewijs (Woninginspectie)** (`https://opleverbewijs.nl/`, alias `https://opleverbewijs.online/`)
    - Doelgroep: Zakelijk & ZZP (vastgoedbeheerders, verhuurders, inspecteurs) en particulieren.
    - Commercieel model: Gratis lokaal (€ 0) · € 4,95 losse inspectie (iDEAL | Wero) · B2B-jaarcontracten.
    - Functies: Begin-, voor- en eindinspecties onder BW 7:224 & Wet goed verhuurderschap, automatische PDOK kadaster- en RVO EP-online energielabel-lookup, offline-first PWA, foto-annotatie, automatische EXIF-/GPS-stripping, SHA-256 verzegeling en A4 PDF-opleverrapport.
@@ -75,6 +75,7 @@ Invoer blijft lokaal in de browser en genereert in één klik een veilig e-mailc
 ## Bedrijfsgegevens & Contact
 - Bedrijfsnaam: Qrispon
 - KvK-nummer: 42253807
+- BTW-id: NL005618957B22
 - E-mail: contact@qrispon.nl · info@qrispon.nl
 - Primaire website: https://www.qrispon.nl/
 - Live spiegel: https://www.qrispon.com/
